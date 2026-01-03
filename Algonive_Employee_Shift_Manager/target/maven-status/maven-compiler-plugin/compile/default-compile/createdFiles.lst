@@ -1,0 +1,9 @@
+com\example\Algonive_Employee_Shift_Manager\repository\ShiftRepository.class
+com\example\Algonive_Employee_Shift_Manager\controller\AuthController.class
+com\example\Algonive_Employee_Shift_Manager\service\ShiftService.class
+com\example\Algonive_Employee_Shift_Manager\model\User.class
+com\example\Algonive_Employee_Shift_Manager\repository\UserRepository.class
+com\example\Algonive_Employee_Shift_Manager\controller\ShiftController.class
+com\example\Algonive_Employee_Shift_Manager\model\Shift.class
+com\example\Algonive_Employee_Shift_Manager\service\UserService.class
+com\example\Algonive_Employee_Shift_Manager\AlgoniveEmployeeShiftManagerApplication.class
